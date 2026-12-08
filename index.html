@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mural de Alimentação Escolar</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f7f1;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #ccc;
+        }
+
+        h1 {
+            color: #258653;
+        }
+
+        .refeicao {
+            margin: 25px 0;
+            padding: 15px;
+            background: #e5f7eb;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #258653;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #17643c;
+        }
+
+        #mensagem {
+            margin-top: 25px;
+        }
+
+        .agradecimento {
+            background: #e5f7eb;
+            border: 2px solid #258653;
+            padding: 20px;
+            border-radius: 12px;
+            color: #258653;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🍎 Mural de Alimentação Escolar</h1>
+
+        <p>Confira o cardápio e escolha suas refeições!</p>
+
+        <div class="refeicao">
+            <h2>☕ Café da manhã</h2>
+            <p>Pão e suco.</p>
+
+            <label>
+                <input type="radio" name="cafe" value="Sim">
+                Vou comer
+            </label>
+
+            <label>
+                <input type="radio" name="cafe" value="Não">
+                Não vou comer
+            </label>
+        </div>
+
+        <div class="refeicao">
+            <h2>🍛 Almoço</h2>
+            <p>Arroz, feijão, frango e salada.</p>
+
+            <label>
+                <input type="radio" name="almoco" value="Sim">
+                Vou comer
+            </label>
+
+            <label>
+                <input type="radio" name="almoco" value="Não">
+                Não vou comer
+            </label>
+        </div>
+
+        <div class="refeicao">
+            <h2>🍞 Lanche</h2>
+            <p>salada de fruta.</p>
+
+            <label>
+                <input type="radio" name="lanche" value="Sim">
+                Vou comer
+            </label>
+
+            <label>
+                <input type="radio" name="lanche" value="Não">
+                Não vou comer
+            </label>
+        </div>
+
+        <button type="button" onclick="confirmar()">
+            Confirmar minhas escolhas
+        </button>
+
+        <div id="mensagem"></div>
+
+    </div>
+
+    
+<script>
+    function confirmar() {
+
+        const cafe = document.querySelector(
+            'input[name="cafe"]:checked'
+        );
+
+        const almoco = document.querySelector(
+            'input[name="almoco"]:checked'
+        );
+
+        const lanche = document.querySelector(
+            'input[name="lanche"]:checked'
+        );
+
+        const mensagem = document.getElementById("mensagem");
+
+        if (!cafe || !almoco || !lanche) {
+            mensagem.innerHTML =
+                "<p style='color:red'>Responda todas as refeições!</p>";
+            return;
+        }
+
+        mensagem.innerHTML = `
+            <div class="agradecimento">
+                <h2>💚 Obrigado pela sua participação!</h2>
+
+                <p>Suas escolhas foram registradas!</p>
+
+                <p>
+                    Você está ajudando a escola a organizar
+                    melhor a alimentação e evitar o desperdício
+                    de alimentos.
+                </p>
+
+                <h3>Juntos fazemos a diferença! 🍎</h3>
+            </div>
+        `;
+
+        mensagem.scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+</script>
+
+</body>
+</html>

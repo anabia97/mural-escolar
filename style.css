@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f7f1;
+    color: #333;
+}
+
+header {
+    background-color: #258653;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.apresentacao {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.apresentacao h2 {
+    color: #258653;
+    margin-bottom: 10px;
+}
+
+.cardapio {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.icone {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #258653;
+    margin-bottom: 10px;
+}
+
+.horario {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.comida {
+    font-size: 17px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.opcoes label {
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.opcoes input {
+    accent-color: #258653;
+    margin-right: 7px;
+}
+
+.confirmacao {
+    text-align: center;
+    padding: 30px;
+}
+
+button {
+    background-color: #258653;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #17643c;
+}
+
+#mensagem {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #258653;
+}
+
+.resultado {
+    background-color: white;
+    max-width: 500px;
+    margin: 20px auto 40px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.resultado h2 {
+    color: #258653;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.resultado p {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+footer {
+    background-color: #258653;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+
+
+.agradecimento {
+    background-color: #e5f7eb;
+    border: 2px solid #258653;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 550px;
+    margin: 20px auto;
+    animation: aparecer 0.5s ease;
+}
+
+.agradecimento h2 {
+    color: #258653;
+    margin-bottom: 15px;
+}
+
+.agradecimento p {
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.agradecimento h3 {
+    color: #258653;
+    margin-top: 15px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
